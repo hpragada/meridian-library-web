@@ -1,0 +1,25 @@
+{
+  "name": "meridian-library",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Meridian Library — community library web application",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "routes": "node tools/gen-routes.js",
+    "verify": "node tools/verify.js",
+    "verify:contrast": "node tools/check-contrast.js",
+    "verify:plants": "node tools/verify-plants.js",
+    "verify:counts": "node tools/count-candidates.js",
+    "verify:journeys": "node tools/verify-journeys.js",
+    "audit": "node tools/audit.js"
+  },
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.0",
+    "playwright": "^1.47.0"
+  }
+}
